@@ -1,0 +1,29 @@
+{
+  "name": "advanced-ecommerce-system",
+  "version": "1.0.0",
+  "description": "Advanced E-Commerce Management System with JSON Server - Full CRUD Application",
+  "main": "advanced-ecommerce-app.html",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000",
+    "server": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "ecommerce",
+    "crud",
+    "json-server",
+    "rest-api",
+    "management-system",
+    "products",
+    "orders",
+    "customers"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.4",
+    "@mui/material": "^7.3.4",
+    "json-server": "^0.17.4"
+  }
+}
